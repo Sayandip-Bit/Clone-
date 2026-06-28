@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Streamflix – Watch Anywhere</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-left">
+      <div class="logo">STREAMFLIX</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">TV Shows</a></li>
+        <li><a href="#">Movies</a></li>
+        <li><a href="#">New & Popular</a></li>
+        <li><a href="#">My List</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <div class="search-icon" id="searchIcon">🔍</div>
+      <input type="text" class="nav-search" id="navSearch" placeholder="Search titles..." />
+      <a href="#" class="sign-in-btn">Sign In</a>
+      <div class="avatar">A</div>
+      <div class="hamburger" id="hamburger">☰</div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-bg">
+      <!-- real dummy hero image from picsum.photos (cinematic landscape) -->
+      <img
+        src="https://picsum.photos/seed/darkmirror/1440/820"
+        alt="Hero background"
+        class="hero-bg-img"
+      />
+    </div>
+
+    <!-- hero content -->
+    <div class="hero-content">
+      <div class="hero-badge">🔥 #1 in Your Country Today</div>
+      <h1 class="hero-title">Dark Mirror</h1>
+      <div class="hero-meta">
+        <span class="match">97% Match</span>
+        <span>2024</span>
+        <span class="rating-badge">18+</span>
+        <span>2h 14m</span>
+        <span class="hd-badge">HD</span>
+      </div>
+      <p class="hero-desc">
+        In a near-future city where every person's memory can be replayed, 
+        one detective discovers her own past has been edited — and someone 
+        powerful wants to keep it that way.
+      </p>
+      <div class="hero-btns">
+        <button class="btn btn-play" id="playBtn">▶ Play</button>
+        <button class="btn btn-more">ⓘ More Info</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ROWS ===================== -->
+  <main class="main-content">
+
+    <!-- Trending Now -->
+    <section class="row-section">
+      <h2 class="row-title">Trending Now</h2>
+      <div class="row-wrapper">
+        <button class="row-arrow left-arrow" data-row="trending">‹</button>
+        <div class="card-row" id="trending"></div>
+        <button class="row-arrow right-arrow" data-row="trending">›</button>
+      </div>
+    </section>
+
+    <!-- Continue Watching -->
+    <section class="row-section">
+      <h2 class="row-title">Continue Watching</h2>
+      <div class="row-wrapper">
+        <button class="row-arrow left-arrow" data-row="continue">‹</button>
+        <div class="card-row" id="continue"></div>
+        <button class="row-arrow right-arrow" data-row="continue">›</button>
+      </div>
+    </section>
+
+    <!-- Top Picks -->
+    <section class="row-section">
+      <h2 class="row-title">Top Picks For You</h2>
+      <div class="row-wrapper">
+        <button class="row-arrow left-arrow" data-row="picks">‹</button>
+        <div class="card-row" id="picks"></div>
+        <button class="row-arrow right-arrow" data-row="picks">›</button>
+      </div>
+    </section>
+
+    <!-- Action & Adventure -->
+    <section class="row-section">
+      <h2 class="row-title">Action & Adventure</h2>
+      <div class="row-wrapper">
+        <button class="row-arrow left-arrow" data-row="action">‹</button>
+        <div class="card-row" id="action"></div>
+        <button class="row-arrow right-arrow" data-row="action">›</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== MODAL ===================== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-hero" id="modalHero"></div>
+      <div class="modal-body">
+        <div class="modal-top">
+          <div>
+            <h2 class="modal-title" id="modalTitle"></h2>
+            <div class="modal-meta" id="modalMeta"></div>
+          </div>
+          <div class="modal-actions">
+            <button class="btn btn-play sm">▶ Play</button>
+            <button class="modal-icon-btn" title="Add to My List">+</button>
+            <button class="modal-icon-btn" title="Like">👍</button>
+          </div>
+        </div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-genres">
+          <span class="genre-label">Genres: </span>
+          <span id="modalGenres"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <p class="footer-tagline">Questions? <a href="#">Call 1-800-STREAM</a></p>
+    <div class="footer-grid">
+      <ul>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Investor Relations</a></li>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Speed Test</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">Help Centre</a></li>
+        <li><a href="#">Jobs</a></li>
+        <li><a href="#">Cookie Preferences</a></li>
+        <li><a href="#">Legal Notices</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">Account</a></li>
+        <li><a href="#">Ways to Watch</a></li>
+        <li><a href="#">Corporate Information</a></li>
+        <li><a href="#">Only on Streamflix</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">Media Centre</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+    <p class="footer-copy">© 2024 Streamflix Clone — For educational purposes only</p>
+  </footer>
+
+  <!-- play modal -->
+  <div class="play-overlay" id="playOverlay">
+    <div class="play-modal">
+      <button class="play-close" id="playClose">✕</button>
+      <div class="fake-player">
+        <div class="player-title" id="playerTitle">Dark Mirror</div>
+        <div class="player-icon">▶</div>
+        <p class="player-sub">Playing in full HD</p>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+        <div class="player-controls">
+          <span>◀◀</span><span id="playPauseBtn">⏸</span><span>▶▶</span>
+          <span class="vol">🔊</span>
+          <span class="time" id="playerTime">0:00 / 2:14:00</span>
+          <span class="fullscreen">⛶</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
